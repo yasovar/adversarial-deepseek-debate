@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adversarial Debate — Live</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark">AD</div>
+      <div>
+        <h1>Adversarial Debate</h1>
+        <div id="track" class="track">waiting for run</div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span id="connection" class="connection">offline</span>
+      <span id="status" class="status idle"><span class="status-dot"></span><span class="status-text">idle</span></span>
+    </div>
+  </header>
+
+  <section class="runbar">
+    <div id="topic" class="topic">No topic yet.</div>
+    <div id="stats" class="stats"></div>
+  </section>
+
+  <nav id="phase-tabs" class="tabs" aria-label="Phases"></nav>
+
+  <div id="error-banner" class="banner banner-error hidden" role="alert"></div>
+  <div id="result-banner" class="banner banner-result hidden" role="status"></div>
+
+  <main class="grid">
+    <section class="panel public-panel">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span class="panel-kicker">Shared</span>
+          <h2>Public record</h2>
+        </div>
+        <span id="public-count" class="count"></span>
+      </div>
+      <div id="public-feed" class="feed">
+        <div class="empty">The public debate will appear here as the first agent responds.</div>
+      </div>
+    </section>
+
+    <section id="agent-panel-0" class="panel agent-panel agent-a">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span class="agent-dot"></span>
+          <h2 data-agent-name>Auditor</h2>
+        </div>
+        <span class="private-label">private context</span>
+      </div>
+      <div class="agent-meta" data-agent-meta></div>
+      <details class="system-box" data-agent-system>
+        <summary>System prompt <span class="muted">(private)</span></summary>
+        <pre></pre>
+      </details>
+      <div class="feed private-feed" data-agent-feed>
+        <div class="empty">No private context yet.</div>
+      </div>
+    </section>
+
+    <section id="agent-panel-1" class="panel agent-panel agent-b">
+      <div class="panel-head">
+        <div class="panel-title">
+          <span class="agent-dot"></span>
+          <h2 data-agent-name>Red Team</h2>
+        </div>
+        <span class="private-label">private context</span>
+      </div>
+      <div class="agent-meta" data-agent-meta></div>
+      <details class="system-box" data-agent-system>
+        <summary>System prompt <span class="muted">(private)</span></summary>
+        <pre></pre>
+      </details>
+      <div class="feed private-feed" data-agent-feed>
+        <div class="empty">No private context yet.</div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
